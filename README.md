@@ -39,8 +39,5 @@ Passive-only OSINT assessment of Safaricom / M-PESA's external attack surface, p
 
 ## AI use
 
-Claude was used to gather and structure passive sources and draft the report. [Add what you verified and edited yourself.]
+Claude was used to gather and structure passive sources and draft the report. 
 
-## Author
-
-[Your name] | [Date] | Mission: Offensive, Recon fundamentals
